@@ -15,7 +15,8 @@ This repository contains Terraform configuration files (`main.tf`) to automate t
 
 ---## Architecture Diagram
 
-![AWS VPC and EC2 Architecture](architecture.png)
+![AWS VPC and EC2 Architecture](architecture.png.jpg)
+
 
 
 ## 🛠 Prerequisites
