@@ -13,7 +13,10 @@ This repository contains Terraform configuration files (`main.tf`) to automate t
   * Security Groups allowing SSH (Port 22) and HTTP (Port 80) traffic
   * Amazon Linux EC2 Instance(s)
 
----
+---## Architecture Diagram
+
+![AWS VPC and EC2 Architecture](architecture.png)
+
 
 ## 🛠 Prerequisites
 
